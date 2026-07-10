@@ -16,6 +16,12 @@ The TypeCHub is compact to help solve the problem of port limitations on devices
 **Bottom Side:**
 ![PCB Bottom](PCB/PCB-Bottom.png)
 
+## PCB Design
+
+The PCB for this project was designed using EasyEDA Pro and is available on OSHWLab.
+
+- **View the PCB:** https://oshwlab.com/braxton.marx22211/project_rrftkchi
+
 ## Features
 
 - **3 more Type-C Ports** - Get more Type-C ports so you can plug more things into your PC!
