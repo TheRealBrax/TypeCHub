@@ -16,7 +16,7 @@ The TypeCHub is compact to help solve the problem of port limitations on devices
 **Bottom Side:**
 ![PCB Bottom](PCB/PCB-Bottom.png)
 
-## PCB Design
+### PCB Design
 
 The PCB for this project was designed using EasyEDA Pro and is available on OSHWLab.
 
