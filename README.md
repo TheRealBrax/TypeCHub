@@ -55,7 +55,7 @@ The PCB for this project was designed using EasyEDA Pro and is available on OSHW
 ## Bill of Materials
 
 | Item | Qty | Unit Cost | Part Link | Total |
-|------|----:|----------:|----------:|------:|
+|------|----:|----------:|--------:|------:|
 | **USB Type-C 16-pin Connector** | 5 | $0.1613 | https://jlcpcb.com/partdetail/C2765186 | $0.8063 |
 | **SL2.1s USB Hub Controller** | 1 | $1.2475 | https://jlcpcb.com/partdetail/C2684433 |$1.2475 |
 | **5.1kΩ Resistors** | 10 | $0.0040 | https://www.lcsc.com/product-detail/C105580.html?s_z=n_q_C105580&globalKeyword=C105580 | $0.0400 |
