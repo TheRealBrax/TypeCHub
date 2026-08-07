@@ -1,8 +1,8 @@
 Item,Qty,Unit Cost,Part Link,Total
 USB Type-C 16-pin Connector,5,0.1613,https://jlcpcb.com/partdetail/C2765186,0.8063
-SL2.1s USB Hub Controller,1,1.2475,,1.2475
-5.1kΩ Resistors,10,0.004,,0.04
-100nF Capacitors,3,0.0236,,0.0708
-1µF Capacitors,8,0.028,,0.224
+SL2.1s USB Hub Controller,1,1.2475,https://jlcpcb.com/partdetail/C2684433,1.2475
+5.1kΩ Resistors,10,0.004,https://www.lcsc.com/product-detail/C105580.html?s_z=n_q_C105580&globalKeyword=C105580,0.04
+100nF Capacitors,3,0.0236,https://www.lcsc.com/product-detail/C15849.html?s_z=n_q_C15849&globalKeyword=C15849,0.0708
+1µF Capacitors,8,0.028,https://www.lcsc.com/product-detail/C14663.html?s_z=n_q_C14663&globalKeyword=C14663,0.224
 PCB (2 assembled boards),2,11.365,,22.73
 Project Total (before shipping),,,,24.89
