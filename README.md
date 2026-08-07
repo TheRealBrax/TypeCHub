@@ -60,7 +60,7 @@ The PCB for this project was designed using EasyEDA Pro and is available on OSHW
 | **SL2.1s USB Hub Controller** | 1 | $1.2475 | https://jlcpcb.com/partdetail/C2684433 |$1.2475 |
 | **5.1kΩ Resistors** | 10 | $0.0040 | https://www.lcsc.com/product-detail/C105580.html?s_z=n_q_C105580&globalKeyword=C105580 | $0.0400 |
 | **100nF Capacitors** | 3 | $0.0236 | https://www.lcsc.com/product-detail/C15849.html?s_z=n_q_C15849&globalKeyword=C15849 | $0.0708 |
-| **1µF Capacitors** | 8 | $0.0280 | https://www.lcsc.com/product-detail/C14663.html?s_z=n_q_C14663&globalKeyword=C14663 | $0.2240 |
+| **1µF Capacitors** | 8 | $0.0280 | [https://www.lcsc.com/product-detail/C14663.html?s_z=n_q_C14663&globalKeyword=C14663](https://www.lcsc.com/product-detail/C14663.html?s_z=n_q_C14663&globalKeyword=C14663) | $0.2240 |
 | **PCB (2 assembled boards)** | 2 | $11.3650 | | $22.7300 |
 | **Project Total (before shipping)** | | | | **$24.89** |
 
