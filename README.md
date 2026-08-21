@@ -51,6 +51,7 @@ The PCB for this project was designed using EasyEDA Pro and is available on OSHW
 - Ensure your device has enough power for all connected peripherals
 - Keep the hub in a cool, dry location
 - Avoid excessive bending of cables
+- The USB Controller is currently USB 2.0 HIGH SPEED
 
 ## Bill of Materials
 
@@ -75,6 +76,7 @@ The board was quoted through JLCPCB.
 
 For issues or questions, please contact me
 
+FYI: I haven't tested the physical version yet
 ## Author
 
 **Braxton Marx**  
